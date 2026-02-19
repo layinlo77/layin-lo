@@ -101,3 +101,26 @@ static void gatts_profile_otau_event_handler(esp_gatts_cb_event_t event, esp_gat
 
 void generate_random_address(esp_bd_addr_t rand_addr);
 char *esp_auth_req_to_str(esp_ble_auth_req_t auth_req);
+
+// ==================================================
+// CUSTOM INTEGRATION FUNCTIONS
+// ==================================================
+
+/**
+ * @brief Initialize BLE stack and Boosted Board protocol
+ * @param connection_callback Function called when connection status changes
+ */
+void boosted_remote_init(void (*connection_callback)(bool connected));
+
+/**
+ * @brief Send throttle data to connected Boosted Board
+ * @param throttle_data 4-byte array containing throttle values
+ * @return 0 on success, -1 on error
+ */
+int boosted_remote_send_throttle(uint8_t *throttle_data);
+
+/**
+ * @brief Check if currently connected to a Boosted Board
+ * @return true if connected, false otherwise
+ */
+bool boosted_remote_is_connected(void);

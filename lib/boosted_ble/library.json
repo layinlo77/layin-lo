@@ -1,0 +1,12 @@
+{
+    "name": "BoostedBLE",
+    "version": "1.0.0",
+    "description": "Boosted Board BLE GATT server protocol",
+    "frameworks": "espidf",
+    "platforms": "espressif32",
+    "build": {
+        "flags": [
+            "-I../../include"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Encoder",
+    "version": "1.0.0",
+    "description": "Rotary encoder driver and throttle controller",
+    "frameworks": "espidf",
+    "platforms": "espressif32",
+    "build": {
+        "flags": [
+            "-I../../include"
+        ]
+    }
+}

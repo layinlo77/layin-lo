@@ -47,3 +47,7 @@ Thumbs.db
 
 # Test outputs
 test_reports/
+-e 
+# Environment files
+*.env
+*.env.*
